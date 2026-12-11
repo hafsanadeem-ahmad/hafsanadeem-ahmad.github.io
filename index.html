@@ -48,7 +48,9 @@ section{padding:46px 0}
 .sec-title svg{flex:none}
 .sub{font-family:'Caveat',cursive;font-size:1.45rem;color:var(--sage-d);margin:0 0 22px}
 .card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:5px 5px 0 var(--lav)}
-.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.about-grid{grid-template-columns:1.4fr 1fr}
+html{scroll-padding-top:70px}
 .card h3{font-size:1.2rem;margin-bottom:4px}
 .meta{color:var(--soft);font-size:.9rem;margin:0 0 10px}
 .tag{display:inline-block;background:var(--sage);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:700;margin:2px 4px 2px 0}
@@ -96,6 +98,23 @@ footer .hand{font-family:'Caveat',cursive;font-size:1.4rem}
 .deco{position:absolute;pointer-events:none}
 @media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.polaroid{order:-1;max-width:260px}nav ul{gap:12px}}
 @media(prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+
+@media(max-width:700px){
+  .about-grid{grid-template-columns:1fr}
+  nav .wrap{padding-top:6px;padding-bottom:6px}
+  .logo{display:none}
+  nav ul{flex-wrap:nowrap;overflow-x:auto;gap:18px;width:100%;scrollbar-width:none;padding:4px 2px}
+  nav ul::-webkit-scrollbar{display:none}
+  nav ul a{white-space:nowrap;font-size:.95rem}
+  html{scroll-padding-top:52px}
+  .wrap{padding:0 16px}
+  .hero{padding:28px 0 20px}
+  section{padding:30px 0}
+  .card{padding:18px;box-shadow:4px 4px 0 var(--lav)}
+  .card ul{padding-left:18px}
+  .btn{padding:10px 16px}
+  .quote{font-size:1.1rem}
+}
 </style>
 </head>
 <body>
@@ -142,7 +161,7 @@ footer .hand{font-family:'Caveat',cursive;font-size:1.4rem}
       <h2>About me</h2>
     </div>
     <p class="sub">the short and sweet version</p>
-    <div class="grid" style="grid-template-columns:1.4fr 1fr">
+    <div class="grid about-grid">
       <div class="card">
         <p style="margin-top:0">I enjoy learning how people think, feel and cope, and I like to see it up close, in real clinics and real conversations.</p>
         <p style="margin-bottom:0">Outside class, I take photos, edit videos and write. Psychology teaches me why people feel the way they do. Photography teaches me to slow down and actually notice it.</p>
